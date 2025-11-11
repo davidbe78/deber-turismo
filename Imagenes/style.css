@@ -1,0 +1,4 @@
+.carousel-inner img {
+  height: 400px; /* puedes probar 300px o 350px */
+  object-fit: cover; /* mantiene proporciones sin deformar */
+}
